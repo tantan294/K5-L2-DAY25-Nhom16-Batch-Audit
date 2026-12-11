@@ -1,0 +1,25 @@
+# Báo cáo cá nhân · Nguyễn Khải Hưng · 2A202603316 · P3
+
+## Phiếu cá nhân
+
+| Phần | Kết luận của tôi | Dấu hiệu tôi nhìn thấy | Cần xem thêm gì, làm gì tiếp |
+| --- | --- | --- | --- |
+| T1 · Frame đo mốc đối chiếu | | | |
+| Lô của tôi ở vòng 1 (lo4) | Nghi lỗi cả lô `L-SIZE` trên Car: box bị nhỏ. Chưa mở box nên chưa xác nhận. | Trung vị Car 3,54 × 1,49 × 1,27 m, bằng 0,877 / 0,856 / 0,852 lần 5 lô còn lại (ngưỡng 0,92–1,08); 0/135 Car nằm trong Bảng 4.3 (5 lô kia 57%). Cyclist bình thường (97% trong bảng). | Mở tối đa 3 Car ở frame khác nhau, xem góc nhìn bên và camera. Nếu đúng thì phóng to Car khoảng 1,17 lần, giữ đáy box (`--keep-base`), rồi đo lại. |
+| Lô của tôi ở vòng 2 (lo3) | Nghi `L-YAW` trên Cyclist, chưa xác nhận bằng camera. | 7/17 Cyclist (41,2%) lệch yaw > 135° so với Car gần nhất trong 8 m, trung vị các lô khác 20%. | Mở s03f14 p25, s03f45 p3, s03f45 p2 và xem camera trước khi quyết định xoay. |
+| Lô của tôi ở vòng 3 (lo1, lo2) | | | |
+| Một cảnh báo của script mà tôi cho là nhầm | `L-SIZE` trên lo2 ở lượt chạy đầu (đã được bỏ). | Car lo2 4,39 × 1,83 × 1,56 m, gần xe điển hình 4,42 × 1,80 × 1,55 m; lệch +9,1% chiều dài so với 5 lô kia vì các lô đó dự đoán Car ngắn hơn. | Giữ điều kiện đối chiếu Bảng 4.3 trước khi báo `L-SIZE`. |
+| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
+
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+
+## Phần việc đã làm
+
+- Vai P3: giữ nhật ký mở box và sửa, đếm ngân sách, báo cáo lỗi model, phiếu lỗi.
+- Vòng 1: đọc kết quả script của lo4.
+
+## Exit ticket
+
+1. Lỗi một box chỉ làm sai riêng box đó. Lỗi cả lô là cùng một sai lệch lặp trên cả một class của lô, nên đo bằng thống kê và thường sửa được bằng một phép biến đổi chung. Ví dụ `L-SIZE` ở lo4: trung vị Car 3,54 × 1,49 × 1,27 m, bằng 0,877 / 0,856 / 0,852 lần 5 lô còn lại, và 0/135 Car nằm trong Bảng 4.3.
+2.
+3. Chọn **Hold**, vì lô dưới 8 box không đủ mẫu để kết luận. Ghi `verdict: "Hold"` cùng `qc_shortfall` (còn bao nhiêu box đủ điều kiện) và `root_cause` cho lô đó trong `ket-qua/diagnosis.json`.
