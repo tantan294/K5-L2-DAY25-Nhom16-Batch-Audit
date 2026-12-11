@@ -1,0 +1,82 @@
+{
+  "group": "N16",
+  "lots": {
+    "lo1": {
+      "flag": true,
+      "type": "L-XY",
+      "scope": "all",
+      "fix": {
+        "dx": -0.4,
+        "dy": 0.4
+      },
+      "evidence": "Dịch thử (-0,4; +0,4) tăng điểm trong box Car 25088 lên 35626, Cyclist 5164 lên 8895; chỉ lô này. Mở 2 box; sau sửa script báo L-NONE.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 2,
+      "final_file": "lo1_fixed.json"
+    },
+    "lo2": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Đáy Car cách mặt đất 0,079 m, bằng mức các lô khác; dịch thử không tăng điểm. Mở 5 box, chỉ thấy lỗi lẻ (E3, E7).",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 5,
+      "final_file": ""
+    },
+    "lo3": {
+      "flag": true,
+      "type": "L-YAW",
+      "scope": "Cyclist",
+      "fix": {
+        "dyaw": 3.14159
+      },
+      "evidence": "Cyclist lệch hơn 135° so với Car gần nhất 7/17, trung vị lô khác 20%; camera: 3 box ngược, 1 không rõ. Sau xoay còn 3/17.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 4,
+      "final_file": "lo3_fixed.json"
+    },
+    "lo4": {
+      "flag": true,
+      "type": "L-SIZE",
+      "scope": "Car",
+      "fix": {
+        "scale_l": 1.14,
+        "scale_w": 1.168,
+        "scale_h": 1.174
+      },
+      "evidence": "Car 3,54x1,49x1,27 m, 0,85 lần lô khác, 0/135 trong Bảng 4.3; mở 2 box thấy box nhỏ hơn xe. Sau sửa 4,04x1,74x1,50 m.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 2,
+      "final_file": "lo4_fixed.json"
+    },
+    "lo5": {
+      "flag": false,
+      "type": "L-NONE",
+      "scope": "",
+      "fix": {},
+      "evidence": "Đáy Car cách mặt đất 0,143 m, lệch tâm Car 0,014 m, không vượt ngưỡng. Mở 3 box sai và xóa (lỗi lẻ).",
+      "verdict": "Release",
+      "root_cause": "model",
+      "opened": 3,
+      "final_file": "lo5_fixed.json"
+    },
+    "lo6": {
+      "flag": true,
+      "type": "L-Z",
+      "scope": "all",
+      "fix": {
+        "dz": -0.5
+      },
+      "evidence": "Đáy Car cao hơn mặt đất 0,518 m, lô khác 0,079 m; Cyclist, Pedestrian cùng cao. Sau sửa còn 0,018 m. Mở 2 box.",
+      "verdict": "Release",
+      "root_cause": "quy trình",
+      "opened": 2,
+      "final_file": "lo6_fixed.json"
+    }
+  }
+}
