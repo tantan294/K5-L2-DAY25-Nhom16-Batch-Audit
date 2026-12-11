@@ -1,55 +1,167 @@
 [
   {
     "lot": "lo1",
-    "flag": true,
-    "type": "L-XY",
+    "flag": false,
+    "type": "L-NONE",
     "evidence": {
-      "n_xy_car": 103,
-      "median_dx_car": 0.158,
-      "median_dy_car": -0.053,
-      "median_xy_mag_car": 0.167,
-      "same_dir_rate_car": 0.379,
-      "other_median_xy_car": [
-        0.124,
-        0.074
-      ],
-      "diff_xy_vs_other_car": [
-        0.035,
-        -0.127
-      ],
-      "diff_xy_mag_car": 0.131,
-      "same_dir_diff_rate_car": 0.194,
-      "shift_base_pts_car": 25086,
-      "shift_best_pts_car": 35591,
-      "shift_gain_car": 0.419,
-      "best_fix_xy_car": [
-        -0.4,
-        0.4
-      ],
-      "n_xy_cyclist": 58,
-      "median_dx_cyclist": 0.173,
-      "median_dy_cyclist": -0.217,
-      "median_xy_mag_cyclist": 0.277,
-      "same_dir_rate_cyclist": 0.793,
-      "other_median_xy_cyclist": [
-        0.002,
-        -0.015
-      ],
-      "diff_xy_vs_other_cyclist": [
-        0.171,
-        -0.201
-      ],
-      "diff_xy_mag_cyclist": 0.264,
-      "same_dir_diff_rate_cyclist": 0.776,
-      "shift_base_pts_cyclist": 5164,
-      "shift_best_pts_cyclist": 8895,
-      "shift_gain_cyclist": 0.723,
-      "best_fix_xy_cyclist": [
-        -0.4,
-        0.4
-      ]
-    },
-    "rule": "batch_rule_xy"
+      "batch_rule_base": {
+        "n_car": 142,
+        "median_base_car": -1.622,
+        "ref_car": -1.74,
+        "diff_ref_car": 0.118,
+        "n_ground_car": 129,
+        "median_dz_ground_car": 0.086,
+        "other_median_dz_ground_car": 0.091,
+        "diff_other_dz_car": -0.005,
+        "n_cyclist": 69,
+        "median_base_cyclist": -1.183,
+        "ref_cyclist": -1.56,
+        "diff_ref_cyclist": 0.377,
+        "n_ground_cyclist": 67,
+        "median_dz_ground_cyclist": 0.315,
+        "other_median_dz_ground_cyclist": 0.116,
+        "diff_other_dz_cyclist": 0.199,
+        "n_pedestrian": 9,
+        "median_base_pedestrian": -1.14,
+        "ref_pedestrian": -1.46,
+        "diff_ref_pedestrian": 0.32,
+        "n_ground_pedestrian": 9,
+        "median_dz_ground_pedestrian": 0.135,
+        "other_median_dz_ground_pedestrian": 0.169,
+        "diff_other_dz_pedestrian": -0.034
+      },
+      "batch_rule_size": {
+        "n_car": 142,
+        "median_lwh_car": [
+          4.045,
+          1.73,
+          1.488
+        ],
+        "in_table_rate_car": 0.577,
+        "ratio_vs_other_car": {
+          "l": 1.006,
+          "w": 0.996,
+          "h": 0.995
+        },
+        "other_in_table_rate_car": 0.531,
+        "diff_in_table_rate_car": 0.046,
+        "n_cyclist": 69,
+        "median_lwh_cyclist": [
+          1.89,
+          0.695,
+          1.753
+        ],
+        "in_table_rate_cyclist": 0.928,
+        "ratio_vs_other_cyclist": {
+          "l": 1.001,
+          "w": 0.996,
+          "h": 1.002
+        },
+        "other_in_table_rate_cyclist": 0.966,
+        "diff_in_table_rate_cyclist": -0.038,
+        "n_pedestrian": 9,
+        "median_lwh_pedestrian": [
+          0.879,
+          0.815,
+          1.724
+        ],
+        "in_table_rate_pedestrian": 0.667,
+        "ratio_vs_other_pedestrian": {
+          "l": 1.0,
+          "w": 1.076,
+          "h": 0.989
+        },
+        "other_in_table_rate_pedestrian": 0.6,
+        "diff_in_table_rate_pedestrian": 0.067
+      },
+      "batch_rule_xy": {
+        "n_xy_car": 121,
+        "median_dx_car": 0.169,
+        "median_dy_car": 0.119,
+        "median_xy_mag_car": 0.206,
+        "same_dir_rate_car": 0.388,
+        "other_median_xy_car": [
+          0.124,
+          0.074
+        ],
+        "diff_xy_vs_other_car": [
+          0.045,
+          0.045
+        ],
+        "diff_xy_mag_car": 0.064,
+        "same_dir_diff_rate_car": 0.289,
+        "shift_base_pts_car": 35626,
+        "shift_best_pts_car": 35626,
+        "shift_gain_car": 0.0,
+        "best_fix_xy_car": [
+          0.0,
+          0.0
+        ],
+        "n_xy_cyclist": 68,
+        "median_dx_cyclist": -0.021,
+        "median_dy_cyclist": 0.011,
+        "median_xy_mag_cyclist": 0.023,
+        "same_dir_rate_cyclist": 0.324,
+        "other_median_xy_cyclist": [
+          0.002,
+          -0.015
+        ],
+        "diff_xy_vs_other_cyclist": [
+          -0.022,
+          0.026
+        ],
+        "diff_xy_mag_cyclist": 0.034,
+        "same_dir_diff_rate_cyclist": 0.324,
+        "shift_base_pts_cyclist": 8895,
+        "shift_best_pts_cyclist": 8895,
+        "shift_gain_cyclist": 0.0,
+        "best_fix_xy_cyclist": [
+          0.0,
+          0.0
+        ]
+      },
+      "batch_rule_yaw": {
+        "n_cyclist_total": 69,
+        "cyclist_lane_align_rate": 0.377,
+        "cyclist_lane_flip_rate": 0.348,
+        "n_cyclist_paired_8m": 35,
+        "n_cyclist_flipped_gt135": 9,
+        "cyclist_flipped_rate": 0.257,
+        "cyclist_perp_rate": 0.429,
+        "other_median_flipped_rate": 0.176,
+        "diff_flipped_rate": 0.081,
+        "n_car_span_checked": 121,
+        "car_v_gt_u_rate": 0.174
+      },
+      "batch_rule_e_rates": {
+        "overall": {
+          "e2": 0.427,
+          "e2_other_median": 0.306,
+          "e2_ratio": 1.4,
+          "e3": 0.009,
+          "e3_other_median": 0.016,
+          "e3_ratio": 0.55,
+          "e6": 0.023,
+          "e6_other_median": 0.042,
+          "e6_ratio": 0.55
+        },
+        "e_rates_car": {
+          "e2": 0.359,
+          "e3": 0.007,
+          "e6": 0.035
+        },
+        "e_rates_cyclist": {
+          "e2": 0.551,
+          "e3": 0.0,
+          "e6": 0.0
+        },
+        "e_rates_pedestrian": {
+          "e2": 0.556,
+          "e3": 0.111,
+          "e6": 0.0
+        }
+      }
+    }
   },
   {
     "lot": "lo2",
@@ -77,16 +189,16 @@
         "diff_ref_cyclist": 0.118,
         "n_ground_cyclist": 28,
         "median_dz_ground_cyclist": 0.116,
-        "other_median_dz_ground_cyclist": 0.209,
-        "diff_other_dz_cyclist": -0.093,
+        "other_median_dz_ground_cyclist": 0.213,
+        "diff_other_dz_cyclist": -0.097,
         "n_pedestrian": 13,
         "median_base_pedestrian": -1.407,
         "ref_pedestrian": -1.46,
         "diff_ref_pedestrian": 0.053,
         "n_ground_pedestrian": 13,
         "median_dz_ground_pedestrian": 0.169,
-        "other_median_dz_ground_pedestrian": 0.125,
-        "diff_other_dz_pedestrian": 0.044
+        "other_median_dz_ground_pedestrian": 0.135,
+        "diff_other_dz_pedestrian": 0.034
       },
       "batch_rule_size": {
         "n_car": 61,
@@ -98,11 +210,11 @@
         "in_table_rate_car": 0.508,
         "ratio_vs_other_car": {
           "l": 1.091,
-          "w": 1.057,
+          "w": 1.056,
           "h": 1.043
         },
-        "other_in_table_rate_car": 0.574,
-        "diff_in_table_rate_car": -0.066,
+        "other_in_table_rate_car": 0.577,
+        "diff_in_table_rate_car": -0.069,
         "n_truck": 8,
         "median_lwh_truck": [
           4.811,
@@ -147,14 +259,14 @@
         "same_dir_rate_car": 0.472,
         "other_median_xy_car": [
           0.124,
-          0.022
+          0.078
         ],
         "diff_xy_vs_other_car": [
           0.337,
-          0.052
+          -0.005
         ],
-        "diff_xy_mag_car": 0.341,
-        "same_dir_diff_rate_car": 0.472,
+        "diff_xy_mag_car": 0.337,
+        "same_dir_diff_rate_car": 0.453,
         "shift_base_pts_car": 29410,
         "shift_best_pts_car": 29410,
         "shift_gain_car": 0.0,
@@ -168,14 +280,14 @@
         "median_xy_mag_cyclist": 0.085,
         "same_dir_rate_cyclist": 0.48,
         "other_median_xy_cyclist": [
-          0.002,
-          -0.021
+          -0.001,
+          -0.015
         ],
         "diff_xy_vs_other_cyclist": [
-          0.083,
-          0.011
+          0.086,
+          0.006
         ],
-        "diff_xy_mag_cyclist": 0.084,
+        "diff_xy_mag_cyclist": 0.086,
         "same_dir_diff_rate_cyclist": 0.48,
         "shift_base_pts_cyclist": 2224,
         "shift_best_pts_cyclist": 2376,
@@ -207,8 +319,8 @@
           "e3_other_median": 0.011,
           "e3_ratio": 8.03,
           "e6": 0.009,
-          "e6_other_median": 0.053,
-          "e6_ratio": 0.17
+          "e6_other_median": 0.042,
+          "e6_ratio": 0.21
         },
         "e_rates_car": {
           "e2": 0.115,
@@ -258,8 +370,8 @@
         "diff_ref_cyclist": 0.014,
         "n_ground_cyclist": 37,
         "median_dz_ground_cyclist": 0.065,
-        "other_median_dz_ground_cyclist": 0.209,
-        "diff_other_dz_cyclist": -0.144,
+        "other_median_dz_ground_cyclist": 0.213,
+        "diff_other_dz_cyclist": -0.148,
         "n_pedestrian": 7,
         "median_base_pedestrian": -1.73,
         "ref_pedestrian": -1.46,
@@ -278,8 +390,8 @@
         ],
         "in_table_rate_car": 0.609,
         "ratio_vs_other_car": {
-          "l": 0.995,
-          "w": 1.005,
+          "l": 0.994,
+          "w": 1.004,
           "h": 1.0
         },
         "other_in_table_rate_car": 0.531,
@@ -320,14 +432,14 @@
         "median_xy_mag_car": 0.068,
         "same_dir_rate_car": 0.353,
         "other_median_xy_car": [
-          0.158,
-          0.074
+          0.169,
+          0.078
         ],
         "diff_xy_vs_other_car": [
-          -0.094,
-          -0.052
+          -0.104,
+          -0.056
         ],
-        "diff_xy_mag_car": 0.107,
+        "diff_xy_mag_car": 0.119,
         "same_dir_diff_rate_car": 0.293,
         "shift_base_pts_car": 45277,
         "shift_best_pts_car": 45277,
@@ -342,15 +454,15 @@
         "median_xy_mag_cyclist": 0.012,
         "same_dir_rate_cyclist": 0.324,
         "other_median_xy_cyclist": [
-          0.005,
-          -0.021
+          0.002,
+          -0.015
         ],
         "diff_xy_vs_other_cyclist": [
-          -0.006,
-          0.009
+          -0.003,
+          0.004
         ],
-        "diff_xy_mag_cyclist": 0.011,
-        "same_dir_diff_rate_cyclist": 0.324,
+        "diff_xy_mag_cyclist": 0.005,
+        "same_dir_diff_rate_cyclist": 0.297,
         "shift_base_pts_cyclist": 4805,
         "shift_best_pts_cyclist": 4805,
         "shift_gain_cyclist": 0.0,
@@ -381,8 +493,8 @@
           "e3_other_median": 0.016,
           "e3_ratio": 0.66,
           "e6": 0.022,
-          "e6_other_median": 0.053,
-          "e6_ratio": 0.41
+          "e6_other_median": 0.042,
+          "e6_ratio": 0.52
         },
         "e_rates_car": {
           "e2": 0.217,
@@ -415,12 +527,12 @@
       ],
       "in_table_rate_car": 0.0,
       "ratio_vs_other_car": {
-        "l": 0.877,
+        "l": 0.875,
         "w": 0.856,
         "h": 0.852
       },
-      "other_in_table_rate_car": 0.574,
-      "diff_in_table_rate_car": -0.574,
+      "other_in_table_rate_car": 0.577,
+      "diff_in_table_rate_car": -0.577,
       "out_dims_car": [
         "l",
         "w",
@@ -469,24 +581,24 @@
         "diff_ref_car": 0.12,
         "n_ground_car": 114,
         "median_dz_ground_car": 0.143,
-        "other_median_dz_ground_car": 0.079,
-        "diff_other_dz_car": 0.064,
+        "other_median_dz_ground_car": 0.086,
+        "diff_other_dz_car": 0.057,
         "n_cyclist": 49,
         "median_base_cyclist": -1.583,
         "ref_cyclist": -1.56,
         "diff_ref_cyclist": -0.023,
         "n_ground_cyclist": 49,
         "median_dz_ground_cyclist": 0.026,
-        "other_median_dz_ground_cyclist": 0.209,
-        "diff_other_dz_cyclist": -0.183,
+        "other_median_dz_ground_cyclist": 0.213,
+        "diff_other_dz_cyclist": -0.187,
         "n_pedestrian": 10,
         "median_base_pedestrian": -1.333,
         "ref_pedestrian": -1.46,
         "diff_ref_pedestrian": 0.127,
         "n_ground_pedestrian": 10,
         "median_dz_ground_pedestrian": 0.494,
-        "other_median_dz_ground_pedestrian": 0.125,
-        "diff_other_dz_pedestrian": 0.369
+        "other_median_dz_ground_pedestrian": 0.135,
+        "diff_other_dz_pedestrian": 0.359
       },
       "batch_rule_size": {
         "n_car": 123,
@@ -498,7 +610,7 @@
         "in_table_rate_car": 0.691,
         "ratio_vs_other_car": {
           "l": 1.024,
-          "w": 1.008,
+          "w": 1.007,
           "h": 1.006
         },
         "other_in_table_rate_car": 0.531,
@@ -542,14 +654,14 @@
         "median_xy_mag_car": 0.014,
         "same_dir_rate_car": 0.323,
         "other_median_xy_car": [
-          0.158,
-          0.074
+          0.169,
+          0.078
         ],
         "diff_xy_vs_other_car": [
-          -0.146,
-          -0.078
+          -0.156,
+          -0.083
         ],
-        "diff_xy_mag_car": 0.165,
+        "diff_xy_mag_car": 0.177,
         "same_dir_diff_rate_car": 0.313,
         "shift_base_pts_car": 39862,
         "shift_best_pts_car": 39862,
@@ -564,15 +676,15 @@
         "median_xy_mag_cyclist": 0.021,
         "same_dir_rate_cyclist": 0.191,
         "other_median_xy_cyclist": [
-          0.005,
-          -0.015
+          0.002,
+          -0.012
         ],
         "diff_xy_vs_other_cyclist": [
-          -0.007,
-          -0.005
+          -0.003,
+          -0.009
         ],
-        "diff_xy_mag_cyclist": 0.008,
-        "same_dir_diff_rate_cyclist": 0.319,
+        "diff_xy_mag_cyclist": 0.01,
+        "same_dir_diff_rate_cyclist": 0.213,
         "shift_base_pts_cyclist": 5005,
         "shift_best_pts_cyclist": 5005,
         "shift_gain_cyclist": 0.0,
@@ -603,8 +715,8 @@
           "e3_other_median": 0.011,
           "e3_ratio": 1.51,
           "e6": 0.055,
-          "e6_other_median": 0.042,
-          "e6_ratio": 1.32
+          "e6_other_median": 0.023,
+          "e6_ratio": 2.42
         },
         "e_rates_car": {
           "e2": 0.293,
@@ -635,8 +747,8 @@
       "diff_ref_car": 0.51,
       "n_ground_car": 117,
       "median_dz_ground_car": 0.518,
-      "other_median_dz_ground_car": 0.079,
-      "diff_other_dz_car": 0.439,
+      "other_median_dz_ground_car": 0.086,
+      "diff_other_dz_car": 0.432,
       "n_cyclist": 59,
       "median_base_cyclist": -0.89,
       "ref_cyclist": -1.56,
@@ -651,8 +763,8 @@
       "diff_ref_pedestrian": 0.608,
       "n_ground_pedestrian": 5,
       "median_dz_ground_pedestrian": 0.873,
-      "other_median_dz_ground_pedestrian": 0.125,
-      "diff_other_dz_pedestrian": 0.748
+      "other_median_dz_ground_pedestrian": 0.135,
+      "diff_other_dz_pedestrian": 0.738
     },
     "rule": "batch_rule_base"
   }
