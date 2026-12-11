@@ -15,6 +15,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | 2A202603177 | Trịnh Đức Hưng | P2 | Script (`src/batch_checks.py`, `batch_report.json`, `script_note.md`, `fix_lot.py`, `batch_report_sau_sua.json`); giữ task `lo3` (`http://localhost:8080/tasks/47/jobs/47`) |
 | 2A202603316 | Nguyễn Khải Hưng | P3 | Nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi; giữ task lo4 |
 | 2A202603341 | Dương Trí Dũng | P4 | Phụ trách QC: đo mốc T1 (`prelabel_report.md`), QC ≥ 60 box, `qc.csv`, `decision.md`  ; giữ task lo5 |
+| 2A202603323 | Bùi Sỹ Tùng | P5 | Thứ 5: nhắc giờ, đổi vòng, kiểm tên tệp, `present.pdf`, `group_report.md`; giữ task lo6 |
 
 ## Chia vòng
 
@@ -48,6 +49,6 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | Phụ trách script: `batch_checks.py`, `fix_lot.py` | P2 · Trịnh Đức Hưng |
 | Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | P3 · Nguyễn Khải Hưng |
 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | P4 · Dương Trí Dũng |
-| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
+| Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | P5 · Bùi Sỹ Tùng |
 
 Làm lô nào thì ngồi máy giữ task của lô đó; máy chung giữ đủ 6 lô (xem [RULES](RULES.md)). Mỗi người ghi một quyết định mình đã đổi sau khi mở box, đưa vào slide 4.
