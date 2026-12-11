@@ -11,6 +11,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
+| 2A202603177 | Trịnh Đức Hưng | P2 | Script (`src/batch_checks.py`, `batch_report.json`, `script_note.md`, `fix_lot.py`, `batch_report_sau_sua.json`); giữ task `lo3` (`http://localhost:8080/tasks/47/jobs/47`) |
 | 2A202603316 | Nguyễn Khải Hưng | P3 | Nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi; giữ task lo4 |
 
 ## Chia vòng
@@ -42,7 +43,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 | Vai trò | Thành viên |
 | --- | --- |
 | Phụ trách hướng dẫn: kế hoạch, mã lỗi, luật quyết định, nguyên nhân gốc | |
-| Phụ trách script: `batch_checks.py`, `fix_lot.py` | |
+| Phụ trách script: `batch_checks.py`, `fix_lot.py` | P2 · Trịnh Đức Hưng |
 | Phụ trách nhật ký: nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi | P3 · Nguyễn Khải Hưng |
 | Phụ trách QC: QC ≥ 60 box, `qc.csv`, `decision.md` | |
 | Thành viên thứ 5: nhắc giờ, đổi vòng, tên tệp, slide | |
