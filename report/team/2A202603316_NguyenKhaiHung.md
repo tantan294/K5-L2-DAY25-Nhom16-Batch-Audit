@@ -6,7 +6,7 @@
 | --- | --- | --- | --- |
 | T1 · Frame đo mốc đối chiếu | | | |
 | Lô của tôi ở vòng 1 (lo4) | Nghi lỗi cả lô `L-SIZE` trên Car: box bị nhỏ. Chưa mở box nên chưa xác nhận. | Trung vị Car 3,54 × 1,49 × 1,27 m, bằng 0,877 / 0,856 / 0,852 lần 5 lô còn lại (ngưỡng 0,92–1,08); 0/135 Car nằm trong Bảng 4.3 (5 lô kia 57%). Cyclist bình thường (97% trong bảng). | Mở tối đa 3 Car ở frame khác nhau, xem góc nhìn bên và camera. Nếu đúng thì phóng to Car khoảng 1,17 lần, giữ đáy box (`--keep-base`), rồi đo lại. |
-| Lô của tôi ở vòng 2 (lo3) | Nghi `L-YAW` trên Cyclist, chưa xác nhận bằng camera. | 7/17 Cyclist (41,2%) lệch yaw > 135° so với Car gần nhất trong 8 m, trung vị các lô khác 20%. | Mở s03f14 p25, s03f45 p3, s03f45 p2 và xem camera trước khi quyết định xoay. |
+| Lô của tôi ở vòng 2 (lo3) | Lỗi cả lô `L-YAW` trên Cyclist, đã xác nhận bằng camera. | 7/17 Cyclist (41,2%) lệch yaw > 135° so với Car gần nhất trong 8 m, trung vị các lô khác 20%. Camera: 3 box ngược 180° (s03f14 p25, s03f45 p2, s04f59 p14), s03f45 p3 không rõ. | Xoay Cyclist 180°, đo lại, xác minh trên box khác ở frame khác. |
 | Lô của tôi ở vòng 3 (lo1, lo2) | | | |
 | Một cảnh báo của script mà tôi cho là nhầm | `L-SIZE` trên lo2 ở lượt chạy đầu (đã được bỏ). | Car lo2 4,39 × 1,83 × 1,56 m, gần xe điển hình 4,42 × 1,80 × 1,55 m; lệch +9,1% chiều dài so với 5 lô kia vì các lô đó dự đoán Car ngắn hơn. | Giữ điều kiện đối chiếu Bảng 4.3 trước khi báo `L-SIZE`. |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |

@@ -1,0 +1,8 @@
+lot,scope,class,param,value,reason,n_boxes,before,after,rechecked
+lo3,lo,Cyclist,dyaw,3.14159,"camera: 3 box nguoc 180 do (pp_id 787, 277, 817), 957 khong ro",38,flipped_rate 0.412 (7/17); lane_flip 0.526; L-YAW,flipped_rate 0.176 (3/17); lane_flip 0.132; L-NONE,
+lo1,lo,all,dx;dy,-0.4;0.4,"box lech +0.4;-0.4 m o ca Car va Cyclist, dich lai tang diem trong box",220,"shift_gain car 0.419, cyclist 0.723; median_xy_mag_cyclist 0.277; e6 0.082; L-XY; diem trong box Car 25088, Cyclist 5164, Pedestrian 156; E6 18 box","shift_gain 0.0; median_xy_mag_cyclist 0.023; e6 0.023; L-NONE; diem trong box Car 35626, Cyclist 8895, Pedestrian 515; E6 5 box",
+lo6,lo,all,dz,-0.5,"day box cao hon mat duong 0.52 m o Car, Cyclist, Pedestrian",192,median_base_car -1.23; median_dz_ground_car 0.518; L-Z; E2 135 box,median_base_car -1.73; median_dz_ground_car 0.018; L-NONE; E2 76 box,
+lo6,le,Car,drop,s04f47:p14,"box ma, khong co vat (pp_id 818)",1,"192 box, co pp_id 818",191 box,
+lo6,le,Cyclist,dyaw,3.14159,camera: box s01f43:p5 (pp_id 487) quay nguoc,1,yaw 3.10,yaw 6.25,
+lo4,lo,Car,"scale l,w,h (keep-base)",1.14;1.168;1.174,"box Car nho hon xe that, 0.85 lan cac lo khac; 0/135 trong Bang 4.3",135,lwh 3.54x1.49x1.27; trong bang 0/135; E3 48; diem trong box 17763; L-SIZE,lwh 4.04x1.74x1.5; trong bang 73/135; E3 1; diem trong box 39311; L-NONE,
+lo5,le,Car;Cyclist,drop,s01f40:p11 p21 p28,"xoa 3 box (pp_id 574, 590, 39); box sai (theo xac nhan cua nhom)",3,182 box,179 box,
