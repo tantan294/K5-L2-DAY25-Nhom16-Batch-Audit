@@ -11,7 +11,7 @@ Mỗi người một dòng. Giữ nguyên cột MSSV vì `labkit` đối chiếu
 
 | MSSV | Họ và tên | Mã vai | Phần việc |
 | --- | --- | --- | --- |
-| 2A202603316 | Nguyễn Khải Hưng | P3 | Nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi; chia lô theo cột P2 (giữ task lo3) |
+| 2A202603316 | Nguyễn Khải Hưng | P3 | Nhật ký mở box và sửa, ngân sách, báo cáo lỗi model, phiếu lỗi; giữ task lo4 |
 
 ## Chia vòng
 
