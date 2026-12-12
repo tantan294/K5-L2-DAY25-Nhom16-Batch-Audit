@@ -2,7 +2,7 @@
 
 ## 1. Tóm tắt
 
-Bốn lô có lỗi cả lô: lo1 lệch vị trí (L-XY), lo3 Cyclist ngược hướng (L-YAW), lo4 Car bị nhỏ (L-SIZE), lo6 box đặt cao 0,5 m (L-Z). lo2 và lo5 không có lỗi cả lô. Nhóm đã sửa bốn lô bằng phép dịch, xoay, co giãn; chạy lại script thì cả 6 lô là L-NONE. Lỗi lẻ vẫn còn và được ghi trong phiếu.
+Bốn lô có lỗi cả lô: lo1 lệch vị trí (L-XY), lo3 Cyclist ngược hướng (L-YAW), lo4 Car bị nhỏ (L-SIZE), lo6 box đặt cao 0,5 m (L-Z). lo2 và lo5 không có lỗi cả lô. Nhóm đã sửa bốn lô bằng phép dịch, xoay, co giãn; chạy lại script thì cả 6 lô là L-NONE. Lỗi lẻ vẫn còn; các lỗi lẻ đã xem ở lo2 ghi trong TK-4.
 
 ## 2. Lỗi theo class × khoảng cách × batch
 
@@ -36,10 +36,12 @@ Các nguyên nhân dưới đây là suy luận của nhóm từ dạng lỗi, c
 
 ## 4. So với Day 24
 
-<P3 điền: điểm yếu thứ nhất của nhóm ở Day 24, giống hay khác lỗi model>
+Số Day 24 lấy từ `member_report_v0.md` và `cr_form.csv` của nhóm (audit vòng 1: 9 lỗi tìm thấy sau lượt 3).
 
-<P3 điền: điểm yếu thứ hai>
+- **Điểm yếu 1, kích thước box (E3).** Day 24 có E3 nhiều nhất: 5 lần, trong đó 4 lần do pre-label, ví dụ Car bị ngắn (l ≈ 3,65 m). Day 25 gặp lại cùng kiểu lỗi ở lo4, nhưng là lỗi cả lô: cả 135 Car nhỏ khoảng 0,85 lần, sửa được bằng một phép co giãn thay vì sửa từng box. lo2 còn E3 lẻ ở 4 Cyclist.
+- **Điểm yếu 2, lệch tâm box (E7).** Day 24 có 3 lần E7 lẻ từng box (lệch 1,15; 0,80; 0,59 m), phải kiểm từng box ở Top view. Day 25, lo1 lệch đều khoảng (+0,4; −0,4) m trên mọi class: nhìn một box khó thấy, đo cả lô mới ra. lo2 vẫn có 1 Car E7 lẻ.
+- **Bài học về xóa box.** Day 24, người kiểm xóa 2 box mà người sau phải thêm lại, nên nhóm đề xuất chỉ xóa khi đã đối chiếu camera và đếm điểm (ĐX-03). Day 25 nhóm xóa 4 box; lý do của 3 box lo5 chưa ghi mã lỗi, là chỗ còn chưa theo đúng đề xuất này.
 
 ## 5. Chưa xem
 
-Pedestrian, Truck, Bus gần như chưa được mở trong CVAT vì số box ít. Số box đã mở ở từng lô xem trong audit_log.csv; lo5 chưa có dòng nào. Lỗi E4, E5, E8 script không đo được.
+Pedestrian, Truck, Bus gần như chưa được mở trong CVAT vì số box ít. Đã mở 18/40 box (xem audit_log.csv). 3 box lo5 đã xóa chưa ghi mã lỗi. Chưa xác minh bằng mắt box khác sau sửa (cột rechecked của fix_log.csv để trống). Lỗi E4, E5, E8 script không đo được.

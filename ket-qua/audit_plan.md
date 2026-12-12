@@ -109,4 +109,5 @@ Cách rút box:
 
 ## 5. Thay đổi sau khóa (ghi giờ và lý do)
 
--
+- thay đổi (ghi bổ sung 12/12 14:54, sau giờ khóa; thay đổi thực hiện ở T3 ngày 11/12): `L-SIZE` thêm điều kiện đối chiếu Bảng 4.3 để tránh báo nhầm lo2; `L-XY` thêm phép dịch thử theo số điểm trong box vì tâm điểm không đủ nhạy khi lệch lớn; `L-YAW` xét cả trường hợp 15–19 cặp kèm chiều làn vì lo3 chỉ có 17 cặp (xem script_note.md).
+- thay đổi (ghi bổ sung 12/12 14:54): lo3 mở 4 box, hơn mức 3 của vòng 2, dùng 1 lượt dự phòng vì box pp_id 957 không rõ hướng.
