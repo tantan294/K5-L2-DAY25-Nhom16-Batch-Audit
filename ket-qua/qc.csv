@@ -1,6 +1,6 @@
 lot,frame,box_id,class,lot_sha256,reviewer,code,level,note
-lo1,s01f29,p13,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,,nang,doi tuong khong hop le
-lo1,s01f29,p21,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,,chinh,sai pixel
+lo1,s01f29,p13,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,E6,nang,doi tuong khong hop le
+lo1,s01f29,p21,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,E6,chinh,sai pixel
 lo1,s01f59,p16,Cyclist,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,OK,,
 lo1,s01f59,p21,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,OK,,
 lo1,s01f59,p31,Car,66f01a3ab2c839ac6a77df320cf567d5fd4165a710452c03fa0bb6724ef92a9d,P4,OK,,
