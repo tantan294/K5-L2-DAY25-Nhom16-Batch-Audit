@@ -9,9 +9,9 @@
 | Lô của tôi ở vòng 2 (lo3) | Lỗi cả lô `L-YAW` trên Cyclist, đã xác nhận bằng camera. | 7/17 Cyclist (41,2%) lệch yaw > 135° so với Car gần nhất trong 8 m, trung vị các lô khác 20%. Camera: 3 box ngược 180° (s03f14 p25, s03f45 p2, s04f59 p14), s03f45 p3 không rõ. | Xoay Cyclist 180°, đo lại, xác minh trên box khác ở frame khác. |
 | Lô của tôi ở vòng 3 (lo1, lo2) | lo1 hết cảnh báo sau sửa theo script; tôi chưa ghi kết quả xác minh bằng mắt. lo2 không sửa cả lô. | lo1: median_xy_mag_cyclist 0,277 → 0,023 m; điểm trong box Car 25088 → 35626. | Mở 2 box lo1 khác (pp_id 64, 46) trên bản đã sửa. |
 | Một cảnh báo của script mà tôi cho là nhầm | `L-SIZE` trên lo2 ở lượt chạy đầu (đã được bỏ). | Car lo2 4,39 × 1,83 × 1,56 m, gần xe điển hình 4,42 × 1,80 × 1,55 m; lệch +9,1% chiều dài so với 5 lô kia vì các lô đó dự đoán Car ngắn hơn. | Giữ điều kiện đối chiếu Bảng 4.3 trước khi báo `L-SIZE`. |
-| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | | | |
+| Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | Không có box riêng mà P3 quyết định giữ rồi phải sửa riêng | Hai box lo4 đều là bằng chứng xác nhận lỗi kích thước cả lô, sau đó phóng cả class Car `1,14/1,168/1,174` | Không ghi một quyết định box không có trong nhật ký; giữ cách sửa cả lô và ghi kết quả script |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu:
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: Tôi còn phân vân ở lo3 vì sau khi xoay vẫn còn 3/17 Cyclist lệch ngược, box s03f45 p3 không rõ hướng, và chưa mở box khác để xác minh.
 
 ## Phần việc đã làm
 

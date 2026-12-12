@@ -16,7 +16,7 @@
 | Một cảnh báo của script mà tôi cho là nhầm | `L-SIZE` của lo2 ở lượt chạy đầu (đã được script loại) | Car 4,39 × 1,83 × 1,56 m, sát Car điển hình 4,42 × 1,80 × 1,55 m; đáy Car −1,75 m | So với Bảng 4.3, không chỉ so với 5 lô còn lại |
 | Một box tôi định giữ nguyên nhưng xem kỹ lại phải sửa | s01f02 p2 (Car, score 0,93) | Dài 4,89 m, sửa còn 4,44 m; `checks.py` không gắn cờ | Không bỏ qua kích thước dù score cao |
 
-Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: <viết sau T7>
+Một điều tôi đổi hoặc vẫn còn phân vân sau khi tự đối chiếu: Sau phản biện, tôi giữ Release cho lo6 vì script sau sửa hết `L-Z` và đáy Car về `+0,018 m`; tôi vẫn phân vân vì P4 chưa mở box khác sau sửa để xác minh bằng mắt. Các box mắt trong nhật ký thuộc lượt xác minh của P5.
 
 ## Exit ticket
 
@@ -26,7 +26,7 @@ Lỗi cả lô là cùng một sai lệch, cùng chiều và cỡ tương tự, 
 
 **2. Sau một phép sửa, bằng chứng nào cho bạn giữ hay hoàn tác?**
 
-Giữ khi chỉ số gây cảnh báo về trong ngưỡng, không chỉ số nào khác xấu đi, và các box khác (chưa dùng để chọn tham số) cũng đúng. Ngược lại thì hoàn tác. Ví dụ với lo6, đáy Car cách mặt đất trước sửa là +0,518 m; sau sửa: <điền từ batch_report_sau_sua.json>, cần ≤ 0,15 m. Sau đó mở ít nhất 2 box khác, ở frame khác, để xem đáy box có chạm mặt đường không: <frame và box_id đã xác minh>.
+Giữ khi chỉ số gây cảnh báo về trong ngưỡng, không chỉ số nào khác xấu đi, và các box khác (chưa dùng để chọn tham số) cũng đúng. Ngược lại thì hoàn tác. Ví dụ với lo6, đáy Car cách mặt đất trước sửa là `+0,518 m`; sau sửa là `+0,018 m`, nằm trong ngưỡng `≤ 0,15 m`, và script báo `L-NONE`. P4 chưa mở box khác sau sửa để xác minh bằng mắt; nhật ký ghi P5 mới mở `s04f47 p14` và `s01f43 p5`.
 
 **3. Nếu lô sau sửa chỉ còn 7 box đủ điều kiện QC, nhóm chọn quyết định gì và ghi ở đâu?**
 
